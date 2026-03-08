@@ -1,6 +1,8 @@
 # Hi, I'm Christophe 👋
 
-💻 Technical Support Specialist with a background in Software Engineering.
+💻 Technical Support Specialist with a background in Software Engineering and a growing focus on Cloud and Infrastructure Engineering.
+
+Cloud • Infrastructure • DevOps • Automation
 
 I enjoy working on infrastructure, automation, and systems that power modern applications.  
 Currently exploring cloud platforms, containerization, CI/CD pipelines, and distributed systems.
