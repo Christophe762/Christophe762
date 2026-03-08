@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Christophe 👋
 
-<!--
-**Christophe762/Christophe762** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Technical Support Specialist with a background in Software Engineering.
 
-Here are some ideas to get you started:
+I enjoy working on infrastructure, automation, and systems that power modern applications.  
+Currently exploring cloud platforms, containerization, CI/CD pipelines, and distributed systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Technologies & Tools
+
+**Infrastructure / Systems**
+- Azure
+- Docker
+- Kubernetes
+- Linux
+- CI/CD
+
+**Microsoft Ecosystem**
+- Active Directory
+- Microsoft 365
+- Windows Server
+
+**Development**
+- Angular
+- .NET
+- Python
+- SQL Server
+
+**Automation & DevOps**
+- Git
+- Bash
+---
+
+## 🌱 Currently Learning
+
+- Kubernetes orchestration
+- Cloud architecture patterns
+- Infrastructure automation
+- Distributed systems
+
+---
+
+## 🎯 Interests
+
+Infrastructure • DevOps • Site Reliability • Platform Engineering
