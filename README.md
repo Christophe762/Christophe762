@@ -4,9 +4,6 @@
 
 Cloud • Infrastructure • DevOps • Automation
 
-I enjoy working on infrastructure, automation, and systems that power modern applications.  
-Currently exploring cloud platforms, containerization, CI/CD pipelines, and distributed systems.
-
 ---
 
 ## 🔧 Technologies & Tools
