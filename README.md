@@ -1,45 +1,86 @@
 # Hi, I'm Christophe 👋
 
-💻 Technical Support Specialist with a background in Software Engineering and a growing focus on Cloud and Infrastructure Engineering.
+💻 Application Support Engineer (L3) with a background in Software Engineering and hands-on experience in production troubleshooting, application development, cloud infrastructure, and automation.
 
-Cloud • Infrastructure • DevOps • Automation
+I enjoy investigating complex technical problems, understanding how systems work, building solutions, and improving application reliability.
+
+**Software Engineering • Cloud • DevOps • AI & Automation**
 
 ---
 
 ## 🔧 Technologies & Tools
 
-**Infrastructure / Systems**
-- Azure
-- Docker
+**Software Engineering**
+- C# / .NET
+- Java
+- Python / FastAPI
+- JavaScript / TypeScript
+- Angular / Node.js
+- REST / GraphQL APIs
+
+**Cloud & Infrastructure**
+- Microsoft Azure
+- AWS
+- Docker / Docker Compose
 - Kubernetes
+- Terraform
 - Linux
+- Nginx
+
+**DevOps & Automation**
+- Git / GitHub
+- GitHub Actions
 - CI/CD
+- Bash / PowerShell
+- Retool
 
-**Microsoft Ecosystem**
-- Active Directory
-- Microsoft 365
-- Windows Server
+**Observability & Reliability**
+- Honeycomb
+- Sentry
+- AWS CloudWatch
+- Distributed Tracing
+- Root Cause Analysis
+- Production Debugging
 
-**Development**
-- Angular
-- .NET
-- Python
+**Databases**
+- PostgreSQL
 - SQL Server
+- ChromaDB
 
-**Automation & DevOps**
-- Git
-- Bash
+**AI & Integration**
+- OpenAI API
+- LLM-powered Applications
+- Vector Databases
+- AI-driven Automation
+
+**Systems & Networking**
+- Windows Server
+- Active Directory
+- TCP/IP
+- DNS
+
 ---
 
-## 🌱 Currently Learning
+## 🚀 Personal Projects
 
+- **Mood Muncher** — AI-powered full-stack application with containerized services and Azure infrastructure provisioned using Terraform.
+- **Cognify** — AI-powered application built with Angular, FastAPI, PostgreSQL, ChromaDB, and OpenAI.
+- **BrainBlitz** — Angular application incorporating CI/CD practices.
+
+---
+
+## 🌱 Currently Exploring
+
+- Cloud-native architectures
 - Kubernetes orchestration
-- Cloud architecture patterns
-- Infrastructure automation
 - Distributed systems
+- Site Reliability Engineering
+- Agentic AI
+- Infrastructure as Code
+- Automated testing
 
 ---
 
 ## 🎯 Interests
 
-Infrastructure • DevOps • Site Reliability • Platform Engineering
+Software Engineering • Cloud Engineering • DevOps • Site Reliability • Platform Engineering • Artificial Intelligence
